@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpeedMeter</string>
+    <string name="current_speed">Current Speed</string>
+    <string name="max_speed">Max Speed</string>
+    <string name="avg_speed">Avg Speed</string>
+    <string name="rec">REC</string>
+    <string name="pause">PAUSE</string>
+    <string name="stop">STOP</string>
+    <string name="share">SHARE</string>
+    <string name="filename_hint">Enter filename</string>
+    <string name="default_filename">speedlog</string>
+    <string name="recording_duration">Recording: %s</string>
+    <string name="mph">mph</string>
+    <string name="no_data">--</string>
+    <string name="permission_required">Location permission is required to record speed</string>
+    <string name="permission_denied">Location permission denied. Please enable it in settings.</string>
+    <string name="enter_filename">Enter filename for recording</string>
+    <string name="filename_empty">Please enter a filename</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="recording_paused">Recording Paused</string>
+    <string name="recording_stopped">Recording Stopped</string>
+    <string name="share_file">Share Speed Log</string>
+    <string name="notification_channel_name">Speed Recording</string>
+    <string name="notification_channel_description">Shows when speed recording is active</string>
+    <string name="notification_title">Speed Recording Active</string>
+    <string name="notification_text">Recording speed data to %s</string>
+    <string name="location_disabled">Please enable location services</string>
+    <string name="error_opening_file">Error opening file for writing</string>
+    <string name="chart_title">Speed vs Time</string>
+    <string name="time_seconds">Time (s)</string>
+    <string name="speed_mph">Speed (mph)</string>
+</resources>
